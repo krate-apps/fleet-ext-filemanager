@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.filemanager",
+  "pages": [
+    {
+      "id": "browse",
+      "title": "File Manager",
+      "route": "/ext/org.fleet.filemanager/browse"
+    }
+  ],
+  "panels": [
+    {
+      "id": "filemanager",
+      "title": "File Manager",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "fm-list",
+      "title": "List directory (empty path = roots)",
+      "fields": [
+        {
+          "name": "path",
+          "label": "Absolute path under download_roots",
+          "kind": "text",
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Adjust List directory (empty path = roots) — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-mkdir",
+      "title": "Create directory",
+      "fields": [
+        {
+          "name": "path",
+          "label": "New directory path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Adjust Create directory — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-rename",
+      "title": "Rename / move",
+      "fields": [
+        {
+          "name": "from",
+          "label": "From path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/old"
+        },
+        {
+          "name": "to",
+          "label": "To path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/new"
+        }
+      ],
+      "description": "Adjust Rename / move — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-copy",
+      "title": "Copy file",
+      "fields": [
+        {
+          "name": "from",
+          "label": "From path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/old"
+        },
+        {
+          "name": "to",
+          "label": "To path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/new"
+        }
+      ],
+      "description": "Adjust Copy file — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-remove",
+      "title": "Remove",
+      "fields": [
+        {
+          "name": "path",
+          "label": "Path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        },
+        {
+          "name": "recursive",
+          "label": "Recursive (directories)",
+          "kind": "boolean"
+        }
+      ],
+      "description": "Adjust Remove — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-bulk",
+      "title": "Bulk move/copy/delete",
+      "fields": [
+        {
+          "name": "op",
+          "label": "Op (move|copy|remove)",
+          "kind": "text",
+          "required": true
+        },
+        {
+          "name": "pathsText",
+          "label": "Paths",
+          "kind": "textarea",
+          "required": true,
+          "help": "One absolute path per line.",
+          "rows": 8
+        },
+        {
+          "name": "to",
+          "label": "Destination dir (move/copy)",
+          "kind": "text",
+          "placeholder": "/data/new"
+        },
+        {
+          "name": "confirm",
+          "label": "Confirm (required for remove)",
+          "kind": "boolean",
+          "advanced": true
+        }
+      ],
+      "description": "Adjust Bulk move/copy/delete — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-checksum",
+      "title": "SHA-256 checksum",
+      "fields": [
+        {
+          "name": "path",
+          "label": "File path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Adjust SHA-256 checksum — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-text",
+      "title": "Read text / NFO",
+      "fields": [
+        {
+          "name": "path",
+          "label": "File path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Adjust Read text / NFO — essentials first, extras under More options."
+    }
+  ]
+}

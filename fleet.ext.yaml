@@ -1,0 +1,18 @@
+schema: 1
+id: org.fleet.filemanager
+name: File Manager
+description: Browse and manage files under download roots.
+version: 1.0.0
+api: ">=1.0.0 <2.0.0"
+engines:
+  - rtorrent
+capabilities:
+  - files.read
+  - files.write
+frontend:
+  type: declarative
+  entry: ui/extension.json
+backend:
+  type: process
+  executable: bin/filemanager-worker
+  protocol: jsonrpc-2
