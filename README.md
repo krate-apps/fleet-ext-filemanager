@@ -12,16 +12,98 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.filemanager</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### List directory (empty path = roots)
+
+Adjust List directory (empty path = roots) — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Absolute path under download_roots (`path`) | text | no | Placeholder: `/data/downloads` |
+
+#### Create directory
+
+Adjust Create directory — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| New directory path (`path`) | text | yes | Placeholder: `/data/downloads` |
+
+#### Rename / move
+
+Adjust Rename / move — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| From path (`from`) | text | yes | Placeholder: `/data/old` |
+| To path (`to`) | text | yes | Placeholder: `/data/new` |
+
+#### Copy file
+
+Adjust Copy file — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| From path (`from`) | text | yes | Placeholder: `/data/old` |
+| To path (`to`) | text | yes | Placeholder: `/data/new` |
+
+#### Remove
+
+Adjust Remove — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Path (`path`) | text | yes | Placeholder: `/data/downloads` |
+| Recursive (directories) (`recursive`) | boolean | no | — |
+
+#### Bulk move/copy/delete
+
+Adjust Bulk move/copy/delete — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Op (move\|copy\|remove) (`op`) | text | yes | — |
+| Paths (`pathsText`) | textarea | yes | One absolute path per line. |
+| Destination dir (move/copy) (`to`) | text | no | Placeholder: `/data/new` |
+| Confirm (required for remove) (`confirm`) | boolean | no | Advanced (under More options). |
+
+#### SHA-256 checksum
+
+Adjust SHA-256 checksum — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| File path (`path`) | text | yes | Placeholder: `/data/downloads` |
+
+#### Read text / NFO
+
+Adjust Read text / NFO — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| File path (`path`) | text | yes | Placeholder: `/data/downloads` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
