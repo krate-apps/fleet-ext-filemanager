@@ -164,6 +164,34 @@
         }
       ],
       "description": "Adjust Read text / NFO — essentials first, extras under More options."
+    },
+    {
+      "id": "fm-preview",
+      "title": "Image preview (path under download_roots)",
+      "fields": [
+        {
+          "name": "path",
+          "label": "Image path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Load a small image preview via host readBase64."
+    },
+    {
+      "id": "fm-mediainfo",
+      "title": "MediaInfo for a path",
+      "fields": [
+        {
+          "name": "path",
+          "label": "Media file path",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/downloads"
+        }
+      ],
+      "description": "Run MediaInfo on a file under download_roots (requires tools.mediainfo)."
     }
   ]
 }

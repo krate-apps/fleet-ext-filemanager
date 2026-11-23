@@ -213,6 +213,34 @@ func handleRequest(req request) {
 			return
 		}
 		reply(req.ID, json.RawMessage(raw))
+	case "ext.filemanager.preview":
+		var p struct {
+			Path string `json:"path"`
+		}
+		if err := json.Unmarshal(req.Params, &p); err != nil || strings.TrimSpace(p.Path) == "" {
+			replyErr(req.ID, "path required")
+			return
+		}
+		raw, err := hostCall("fleet.files.readBase64", map[string]any{"path": strings.TrimSpace(p.Path)})
+		if err != nil {
+			replyErr(req.ID, err.Error())
+			return
+		}
+		reply(req.ID, json.RawMessage(raw))
+	case "ext.filemanager.mediainfo":
+		var p struct {
+			Path string `json:"path"`
+		}
+		if err := json.Unmarshal(req.Params, &p); err != nil || strings.TrimSpace(p.Path) == "" {
+			replyErr(req.ID, "path required")
+			return
+		}
+		raw, err := hostCall("fleet.files.mediainfo", map[string]any{"path": strings.TrimSpace(p.Path)})
+		if err != nil {
+			replyErr(req.ID, err.Error())
+			return
+		}
+		reply(req.ID, json.RawMessage(raw))
 	default:
 		replyErr(req.ID, fmt.Sprintf("method not found: %s", req.Method))
 	}
