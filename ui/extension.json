@@ -1,197 +1,197 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.filemanager",
   "pages": [
     {
       "id": "browse",
-      "title": "File Manager",
+      "title": "pages.browse.title",
       "route": "/ext/org.fleet.filemanager/browse"
     }
   ],
   "panels": [
     {
       "id": "filemanager",
-      "title": "File Manager",
+      "title": "panels.filemanager.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "fm-list",
-      "title": "List directory (empty path = roots)",
+      "title": "forms.fm-list.title",
       "fields": [
         {
           "name": "path",
-          "label": "Absolute path under download_roots",
+          "label": "forms.fm-list.fields.path.label",
           "kind": "text",
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-list.fields.path.placeholder"
         }
       ],
-      "description": "Adjust List directory (empty path = roots) — essentials first, extras under More options."
+      "description": "forms.fm-list.description"
     },
     {
       "id": "fm-mkdir",
-      "title": "Create directory",
+      "title": "forms.fm-mkdir.title",
       "fields": [
         {
           "name": "path",
-          "label": "New directory path",
+          "label": "forms.fm-mkdir.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-mkdir.fields.path.placeholder"
         }
       ],
-      "description": "Adjust Create directory — essentials first, extras under More options."
+      "description": "forms.fm-mkdir.description"
     },
     {
       "id": "fm-rename",
-      "title": "Rename / move",
+      "title": "forms.fm-rename.title",
       "fields": [
         {
           "name": "from",
-          "label": "From path",
+          "label": "forms.fm-rename.fields.from.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/old"
+          "placeholder": "forms.fm-rename.fields.from.placeholder"
         },
         {
           "name": "to",
-          "label": "To path",
+          "label": "forms.fm-rename.fields.to.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/new"
+          "placeholder": "forms.fm-rename.fields.to.placeholder"
         }
       ],
-      "description": "Adjust Rename / move — essentials first, extras under More options."
+      "description": "forms.fm-rename.description"
     },
     {
       "id": "fm-copy",
-      "title": "Copy file",
+      "title": "forms.fm-copy.title",
       "fields": [
         {
           "name": "from",
-          "label": "From path",
+          "label": "forms.fm-copy.fields.from.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/old"
+          "placeholder": "forms.fm-copy.fields.from.placeholder"
         },
         {
           "name": "to",
-          "label": "To path",
+          "label": "forms.fm-copy.fields.to.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/new"
+          "placeholder": "forms.fm-copy.fields.to.placeholder"
         }
       ],
-      "description": "Adjust Copy file — essentials first, extras under More options."
+      "description": "forms.fm-copy.description"
     },
     {
       "id": "fm-remove",
-      "title": "Remove",
+      "title": "forms.fm-remove.title",
       "fields": [
         {
           "name": "path",
-          "label": "Path",
+          "label": "forms.fm-remove.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-remove.fields.path.placeholder"
         },
         {
           "name": "recursive",
-          "label": "Recursive (directories)",
+          "label": "forms.fm-remove.fields.recursive.label",
           "kind": "boolean"
         }
       ],
-      "description": "Adjust Remove — essentials first, extras under More options."
+      "description": "forms.fm-remove.description"
     },
     {
       "id": "fm-bulk",
-      "title": "Bulk move/copy/delete",
+      "title": "forms.fm-bulk.title",
       "fields": [
         {
           "name": "op",
-          "label": "Op (move|copy|remove)",
+          "label": "forms.fm-bulk.fields.op.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "pathsText",
-          "label": "Paths",
+          "label": "forms.fm-bulk.fields.pathsText.label",
           "kind": "textarea",
           "required": true,
-          "help": "One absolute path per line.",
+          "help": "forms.fm-bulk.fields.pathsText.help",
           "rows": 8
         },
         {
           "name": "to",
-          "label": "Destination dir (move/copy)",
+          "label": "forms.fm-bulk.fields.to.label",
           "kind": "text",
-          "placeholder": "/data/new"
+          "placeholder": "forms.fm-bulk.fields.to.placeholder"
         },
         {
           "name": "confirm",
-          "label": "Confirm (required for remove)",
+          "label": "forms.fm-bulk.fields.confirm.label",
           "kind": "boolean",
           "advanced": true
         }
       ],
-      "description": "Adjust Bulk move/copy/delete — essentials first, extras under More options."
+      "description": "forms.fm-bulk.description"
     },
     {
       "id": "fm-checksum",
-      "title": "SHA-256 checksum",
+      "title": "forms.fm-checksum.title",
       "fields": [
         {
           "name": "path",
-          "label": "File path",
+          "label": "forms.fm-checksum.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-checksum.fields.path.placeholder"
         }
       ],
-      "description": "Adjust SHA-256 checksum — essentials first, extras under More options."
+      "description": "forms.fm-checksum.description"
     },
     {
       "id": "fm-text",
-      "title": "Read text / NFO",
+      "title": "forms.fm-text.title",
       "fields": [
         {
           "name": "path",
-          "label": "File path",
+          "label": "forms.fm-text.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-text.fields.path.placeholder"
         }
       ],
-      "description": "Adjust Read text / NFO — essentials first, extras under More options."
+      "description": "forms.fm-text.description"
     },
     {
       "id": "fm-preview",
-      "title": "Image preview (path under download_roots)",
+      "title": "forms.fm-preview.title",
       "fields": [
         {
           "name": "path",
-          "label": "Image path",
+          "label": "forms.fm-preview.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-preview.fields.path.placeholder"
         }
       ],
-      "description": "Load a small image preview via host readBase64."
+      "description": "forms.fm-preview.description"
     },
     {
       "id": "fm-mediainfo",
-      "title": "MediaInfo for a path",
+      "title": "forms.fm-mediainfo.title",
       "fields": [
         {
           "name": "path",
-          "label": "Media file path",
+          "label": "forms.fm-mediainfo.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.fm-mediainfo.fields.path.placeholder"
         }
       ],
-      "description": "Run MediaInfo on a file under download_roots (requires tools.mediainfo)."
+      "description": "forms.fm-mediainfo.description"
     }
   ]
 }
